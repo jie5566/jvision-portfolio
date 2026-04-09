@@ -1,44 +1,16 @@
-# JVision Portfolio
+# React + Vite
 
-A creative portfolio website exploring a more immersive way to present visual work through motion, atmosphere, and interaction.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## About the Project
+Currently, two official plugins are available:
 
-JVision Portfolio is a personal portfolio website built to showcase creative work in a more expressive and experimental format. Rather than using a traditional portfolio grid, this project explores a layered visual experience with cascading project cards, cinematic transitions, and interactive effects.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-The goal of this project is not only to present projects, but also to reflect a personal visual language and a more emotional way of navigating digital space.
+## React Compiler
 
-## Concept
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-This portfolio is designed as an interactive visual experience.  
-It combines minimalist layout, motion-driven transitions, and experimental ripple effects to create a browsing experience that feels more alive and atmospheric than a conventional portfolio site.
+## Expanding the ESLint configuration
 
-The project includes:
-
-- A homepage with an immersive cascading project layout
-- Project detail views with image and video support
-- An about page with visual reveal interaction
-- A contact page with motion-based interaction
-- Experimental WebGL-inspired ripple effects
-
-## Tech Stack
-
-- React
-- Vite
-- Tailwind CSS
-- JavaScript
-- WebGL Canvas
-- HTML5 / CSS3
-
-## Project Structure
-
-```bash
-my-portfolio/
-├── public/
-├── src/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── package.json
-├── vite.config.js
-└── README.md
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
